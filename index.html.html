@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CJ Urban Threads | Clothing Registration</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Particles background */
+    #particles-js {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: #0d0d0d;
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #ffffffcc;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      color: #333;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    form {
+      margin-top: 20px;
+    }
+
+    fieldset {
+      border: none;
+      margin-bottom: 25px;
+    }
+
+    legend {
+      font-size: 1.3em;
+      font-weight: bold;
+      color: #2980b9;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    /* Techy Button */
+    .pay-btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #00ffcc, #0077ff);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      margin-top: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: 0.3s;
+      width: 100%;
+    }
+    .pay-btn:hover {
+      background: linear-gradient(90deg, #0077ff, #00ffcc);
+      box-shadow: 0 0 15px rgba(0,255,200,0.8);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    caption {
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+      color: #2c3e50;
+      margin-top: 40px;
+    }
+
+    .site-footer {
+      background-color: #000000;
+      color: #ecf0f1;
+      padding: 20px 15px;
+      text-align: center;
+      font-size: 0.95em;
+      margin-top: 40px;
+      border-top: 4px solid #000000;
+      border-radius: 0 0 12px 12px;
+    }
+
+    .site-footer p {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Particles Background -->
+  <div id="particles-js"></div>
+
+  <div class="container">
+    <div class="logo-section" style="text-align:center;">
+      <img src="C:\Users\USER\Desktop\unkown gon be known\images\unkown piece 1.jpg"
+           style="width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid red;box-shadow:0 0 10px rgba(255,0,0,0.7);"
+           alt="Urban Threads Logo">
+    </div>
+    <h1>Unknown Gon be KNOWn </h1>
+    <h4>presents. Unknown </h4>
+    <p style="text-align:center;">Select your favorite streetwear style</p>
+
+    <form id="orderForm">
+      <fieldset>
+        <legend>Style Preferences</legend>
+
+        <label for="wear_type">Type of Wear:</label>
+        <select id="wear_type" name="wear_type">
+          <option value="plain">The Unknown plain tees</option>
+          <option value="divas">The Unknown divas</option>
+        </select>
+
+        <label for="size">Select Size:</label>
+        <select id="size" name="size">
+          <option value="small">Small</option>
+          <option value="medium">Medium</option>
+          <option value="large">Large</option>
+          <option value="xl">XL</option>
+        </select>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </fieldset>
+
+      <button type="button" class="pay-btn" id="payBtn">Pay with Paystack</button>
+    </form>
+
+    <caption>THE KNOWN TEES</caption>
+    <div class="gallery">
+      <img src="C:\Users\USER\Desktop\unkown gon be known\images\unkown piece 3.jpg" alt="tee 1">
+      <img src="C:\Users\USER\Desktop\unkown gon be known\images\unkown pice 4.jpg" alt="tee 2">
+      <img src="C:\Users\USER\Desktop\unkown gon be known\images\unkown peice 5.jpg" alt="tee 4">
+      <img src="C:\Users\USER\Desktop\unkown gon be known\images\where is home .jpg" alt = "tee 5">
+    </div>
+
+    <caption>The Unknown Divas</caption>
+    <div class="gallery">
+      <img src="C:\Users\USER\Desktop\unkown gon be known\images\unknown divas.jpg" alt="divas">
+      </div>
+    <p> To be continued. Late December stay tuned for the drop.</p>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+       <p><strong>Contact:</strong> UNKnown CEO :  07075415282 ;08137085354
+         <p><trong> Company Email; Unk7wn0@gmail.com </p>
+          <P>Developer details </P>
+             <p><strong>Contact:</strong> udehjoshua411@gmail.com | +234 906 157 2820</p>
+        <p><strong>Developer:</strong> Ude Joshua C.J</p>
+        <p>&copy; 2025 Unknown. All rights reserved.</p>
+        <p><em>All designs and images are by snt dicey. No copyright infringement will be tolerated</em></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Particles.js -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script>
+  particlesJS("particles-js", {
+    "particles": {
+      "number": {"value": 100, "density": {"enable": true, "value_area": 800}},
+      "color": {"value": "#00ffcc"},
+      "shape": {"type": "circle"},
+      "opacity": {"value": 0.5, "random": true},
+      "size": {"value": 3, "random": true},
+      "line_linked": {"enable": true, "distance": 150, "color": "#00ffcc", "opacity": 0.4, "width": 1},
+      "move": {"enable": true, "speed": 2}
+    },
+    "interactivity": {
+      "detect_on": "canvas",
+      "events": {
+        "onhover": {"enable": true, "mode": "grab"},
+        "onclick": {"enable": true, "mode": "push"}
+      },
+      "modes": {"grab": {"distance": 200, "line_linked": {"opacity": 0.6}}}
+    },
+    "retina_detect": true
+  });
+  </script>
+
+  <!-- Paystack -->
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script>
+  document.getElementById('payBtn').addEventListener('click', function () {
+    let email = document.getElementById('email').value;
+    if(!email) {
+      alert("Please enter your email before paying.");
+      return;
+    }
+
+    var handler = PaystackPop.setup({
+      key: 'your-public-key-here', // replace with your Paystack public key
+      email: email,
+      amount: 15000 * 100, // amount in kobo (example: ₦5000)
+      currency: "NGN",
+      callback: function(response) {
+        alert('Payment complete! Reference: ' + response.reference);
+      },
+      onClose: function() {
+        alert('Transaction was not completed.');
+      }
+    });
+    handler.openIframe();
+  });
+  </script>
+</body>
+</html>
